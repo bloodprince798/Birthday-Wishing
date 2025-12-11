@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Birthday Celebration 🎂</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-elements">
+        <div class="particle particle-1"></div>
+        <div class="particle particle-2"></div>
+        <div class="particle particle-3"></div>
+        <div class="particle particle-4"></div>
+        <div class="particle particle-5"></div>
+    </div>
+
+    <!-- Name Input Screen -->
+    <div id="nameInputScreen" class="screen active">
+        <div class="container">
+            <div class="logo animate__animated animate__bounceIn">
+                <i class="fas fa-birthday-cake"></i>
+                <h1>BirthdayMagic</h1>
+            </div>
+            
+            <div class="welcome-text animate__animated animate__fadeIn">
+                <h2><span class="highlight">🎉 Welcome to Your Special Day! 🎉</span></h2>
+                <p class="subtitle">Where every moment is filled with joy and magic ✨</p>
+            </div>
+            
+            <div class="input-container animate__animated animate__zoomIn">
+                <div class="input-group">
+                    <div class="input-icon">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <input type="text" id="nameInput" placeholder="Type your beautiful name here..." autocomplete="off">
+                    <div class="input-effects">
+                        <span class="focus-border"></span>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button id="submitBtn" class="btn magic-btn">
+                        <i class="fas fa-magic"></i>
+                        <span>Start Magic Celebration</span>
+                        <div class="btn-shine"></div>
+                    </button>
+                    
+                    <button id="cancelBtn" class="btn ghost-btn">
+                        <i class="fas fa-redo"></i>
+                        <span>Reset</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="hints animate__animated animate__fadeInUp">
+                <div class="hint-item">
+                    <i class="fas fa-sparkles"></i>
+                    <p>Enter your name to unlock magical birthday wishes!</p>
+                </div>
+                <div class="hint-item">
+                    <i class="fas fa-gift"></i>
+                    <p>Special surprises await you inside! 🎁</p>
+                </div>
+            </div>
+            
+            <div class="floating-emojis">
+                <span>🎈</span>
+                <span>🎂</span>
+                <span>🎁</span>
+                <span>✨</span>
+                <span>🎉</span>
+            </div>
+        </div>
+        
+        <!-- Floating Party Papers -->
+        <div class="party-papers"></div>
+    </div>
+
+    <!-- Birthday Animation Screen -->
+    <div id="birthdayScreen" class="screen">
+        <!-- Background Decorations -->
+        <div class="celebration-bg">
+            <div class="twinkling-stars"></div>
+            <div class="floating-hearts">
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-heart"></i>
+            </div>
+        </div>
+        
+        <div class="birthday-container">
+            <!-- Balloons Container -->
+            <div class="balloons-container">
+                <div class="balloon balloon1" data-tilt>
+                    <div class="balloon-string"></div>
+                </div>
+                <div class="balloon balloon2" data-tilt>
+                    <div class="balloon-string"></div>
+                </div>
+                <div class="balloon balloon3" data-tilt>
+                    <div class="balloon-string"></div>
+                </div>
+                <div class="balloon balloon4" data-tilt>
+                    <div class="balloon-string"></div>
+                </div>
+                <div class="balloon balloon5" data-tilt>
+                    <div class="balloon-string"></div>
+                </div>
+            </div>
+            
+            <!-- Birthday Banner -->
+            <div class="birthday-banner animate__animated">
+                <div class="banner-content">
+                    <h2>🎂 Happy Birthday! 🎂</h2>
+                    <div class="banner-subtitle">To: <span id="displayName" class="name-highlight"></span></div>
+                </div>
+                <div class="banner-decoration"></div>
+            </div>
+            
+            <!-- Cake Table Setup -->
+            <div class="cake-table-container">
+                <div class="table">
+                    <div class="table-top"></div>
+                    <div class="table-leg leg1"></div>
+                    <div class="table-leg leg2"></div>
+                    <div class="table-leg leg3"></div>
+                    <div class="table-leg leg4"></div>
+                    <div class="table-shadow"></div>
+                </div>
+                
+                <div class="cake-setup">
+                    <!-- Cake -->
+                    <div class="cake" id="birthdayCake">
+                        <div class="cake-plate"></div>
+                        <div class="cake-bottom"></div>
+                        <div class="cake-middle"></div>
+                        <div class="cake-top"></div>
+                        <div class="cake-icing"></div>
+                        
+                        <!-- Candles -->
+                        <div class="candles">
+                            <div class="candle">
+                                <div class="candle-wick"></div>
+                                <div class="flame">
+                                    <div class="flame-inner"></div>
+                                    <div class="flame-outer"></div>
+                                    <div class="flame-spark"></div>
+                                </div>
+                            </div>
+                            <div class="candle">
+                                <div class="candle-wick"></div>
+                                <div class="flame">
+                                    <div class="flame-inner"></div>
+                                    <div class="flame-outer"></div>
+                                    <div class="flame-spark"></div>
+                                </div>
+                            </div>
+                            <div class="candle">
+                                <div class="candle-wick"></div>
+                                <div class="flame">
+                                    <div class="flame-inner"></div>
+                                    <div class="flame-outer"></div>
+                                    <div class="flame-spark"></div>
+                                </div>
+                            </div>
+                            <div class="candle">
+                                <div class="candle-wick"></div>
+                                <div class="flame">
+                                    <div class="flame-inner"></div>
+                                    <div class="flame-outer"></div>
+                                    <div class="flame-spark"></div>
+                                </div>
+                            </div>
+                            <div class="candle">
+                                <div class="candle-wick"></div>
+                                <div class="flame">
+                                    <div class="flame-inner"></div>
+                                    <div class="flame-outer"></div>
+                                    <div class="flame-spark"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Knife (Desktop) -->
+                    <div class="knife" id="cakeKnife">
+                        <div class="knife-handle"></div>
+                        <div class="knife-blade"></div>
+                        <div class="knife-shine"></div>
+                    </div>
+                    
+                    <!-- Cut Button (Mobile) -->
+                    <button id="cutCakeBtnMobile" class="cut-btn-mobile">
+                        <i class="fas fa-utensils"></i>
+                        <span>Cut the Cake</span>
+                    </button>
+                </div>
+                
+                <div class="table-decor">
+                    <div class="decor decor1"></div>
+                    <div class="decor decor2"></div>
+                    <div class="decor decor3"></div>
+                </div>
+            </div>
+            
+            <!-- Birthday Message -->
+            <div class="birthday-message-container">
+                <div class="message-card">
+                    <div class="message-header">
+                        <i class="fas fa-quote-left"></i>
+                        <h3 class="message-title">Special Birthday Wishes ✨</h3>
+                        <i class="fas fa-quote-right"></i>
+                    </div>
+                    
+                    <div class="typewriter-container">
+                        <div id="typewriterText" class="typewriter-text"></div>
+                        <div class="cursor"></div>
+                    </div>
+                    
+                    <div class="blessings-list">
+                        <div class="blessing-item">
+                            <i class="fas fa-star"></i>
+                            <span>Khushiyan jo dil ko halka kar dein</span>
+                        </div>
+                        <div class="blessing-item">
+                            <i class="fas fa-star"></i>
+                            <span>Hansi jo thakaan ka "factory reset" kar de</span>
+                        </div>
+                        <div class="blessing-item">
+                            <i class="fas fa-star"></i>
+                            <span>Log jo tumhe waqai appreciate karein</span>
+                        </div>
+                        <div class="blessing-item">
+                            <i class="fas fa-star"></i>
+                            <span>Rabb ki rehmat jo zindagi aasaan banaye</span>
+                        </div>
+                    </div>
+                    
+                    <div class="allah-blessings">
+                        <h4><i class="fas fa-moon"></i> Allah's Blessings:</h4>
+                        <div class="blessings-grid">
+                            <div class="grid-item">
+                                <i class="fas fa-peace"></i>
+                                <span>Sukoon</span>
+                            </div>
+                            <div class="grid-item">
+                                <i class="fas fa-seedling"></i>
+                                <span>Barkat</span>
+                            </div>
+                            <div class="grid-item">
+                                <i class="fas fa-trophy"></i>
+                                <span>Kamyabi</span>
+                            </div>
+                            <div class="grid-item">
+                                <i class="fas fa-hands-praying"></i>
+                                <span>Duaon ki Qabooliyat</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Shared By Section -->
+                    <div id="sharedByContainer" class="shared-by">
+                        <div class="shared-icon">
+                            <i class="fas fa-share-alt"></i>
+                        </div>
+                        <p>Shared by: <span id="sharedByName">Someone Special</span></p>
+                    </div>
+                    
+                    <!-- Share Options -->
+                    <div class="share-section">
+                        <h4><i class="fas fa-share-nodes"></i> Share this Magic:</h4>
+                        <div class="share-buttons">
+                            <button class="share-btn whatsapp" data-platform="whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                                WhatsApp
+                            </button>
+                            <button class="share-btn facebook" data-platform="facebook">
+                                <i class="fab fa-facebook"></i>
+                                Facebook
+                            </button>
+                            <button class="share-btn twitter" data-platform="twitter">
+                                <i class="fab fa-twitter"></i>
+                                Twitter
+                            </button>
+                            <button class="share-btn gmail" data-platform="gmail">
+                                <i class="fas fa-envelope"></i>
+                                Gmail
+                            </button>
+                            <button class="share-btn copy" data-platform="copy">
+                                <i class="fas fa-copy"></i>
+                                Copy Link
+                            </button>
+                        </div>
+                        <div class="share-input-group">
+                            <input type="text" id="shareUrl" readonly value="https://birthdaymagic.com/wish">
+                            <button id="copyUrlBtn" class="copy-url-btn">
+                                <i class="fas fa-clipboard"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Developer Info -->
+                    <div class="developer-info">
+                        <div class="dev-content">
+                            <div class="dev-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <div class="dev-text">
+                                <h5>Created with ❤️ by <span class="dev-name">Developer Zain</span></h5>
+                                <p class="dev-date">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    Created on 11th December 2025
+                                </p>
+                                <p class="dev-tagline">
+                                    <i class="fas fa-sparkles"></i>
+                                    Making celebrations magical since 2025
+                                </p>
+                            </div>
+                        </div>
+                        <div class="dev-signature">
+                            <p>✨ Stay Blessed, Stay Happy, Stay Magical! ✨</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Restart Button -->
+                    <button id="restartBtn" class="restart-btn">
+                        <i class="fas fa-birthday-cake"></i>
+                        Create Another Magic Wish
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Party Papers -->
+        <div class="party-papers"></div>
+        
+        <!-- Confetti Container -->
+        <div class="confetti-container"></div>
+        
+        <!-- Sound Toggle -->
+        <button id="soundToggle" class="sound-toggle">
+            <i class="fas fa-volume-up"></i>
+        </button>
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="backgroundMusic" loop>
+        <source src="https://assets.mixkit.co/music/preview/mixkit-happy-birthday-to-you-443.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="cutSound" src="https://assets.mixkit.co/sfx/preview/mixkit-magic-sparkle-300.mp3"></audio>
+    <audio id="confettiSound" src="https://assets.mixkit.co/sfx/preview/mixkit-party-horn-sound-2927.mp3"></audio>
+
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-tilt@1.7.0/dist/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
